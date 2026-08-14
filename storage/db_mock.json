@@ -1,0 +1,504 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Library Admin",
+      "email": "askwuln@gmail.com",
+      "registration_number": null,
+      "password_hash": "f0c055ee1e7c52d0a0b1717804473852:f4adad8175f7de4fac963bccc9a1577ed5c8d599460100214892f57546d1d9316a7b4ea70e962ab29ad100a3af39878b940731b1f3be9f6a0039e97ba6243c30",
+      "role": "admin",
+      "status": "active",
+      "otp_code": null,
+      "otp_expires_at": null,
+      "created_at": "2026-07-08T12:15:16.093Z"
+    },
+    {
+      "id": 2,
+      "name": "rasika",
+      "email": "rasikar@wyb.ac.lk",
+      "registration_number": null,
+      "password_hash": "f0c055ee1e7c52d0a0b1717804473852:a046e5bd0b77fd6a5a072d580fbd7e1bcbd6ba618e934fed67f2d38b432c793723b902267ac1cd5c8b7f4c6d670bf90160c980415a775a7cf935d73146134605",
+      "role": "operator",
+      "status": "active",
+      "otp_code": null,
+      "otp_expires_at": null,
+      "created_at": "2026-07-08T12:15:16.093Z"
+    },
+    {
+      "id": 3,
+      "name": "John Student",
+      "email": "sa.wuln@wyb.ac.lk",
+      "registration_number": "234001",
+      "password_hash": "f0c055ee1e7c52d0a0b1717804473852:4e7cbda3639f5d6d83f527e3965a943a6ec039a14c2021d9325042bccb7dd53d1caa2b45b8a7b3a88f89a5762971e59ab339e1c09215329bde2c1f57a84b178a",
+      "role": "student",
+      "status": "active",
+      "otp_code": null,
+      "otp_expires_at": null,
+      "created_at": "2026-07-08T12:15:16.093Z"
+    },
+    {
+      "id": 4,
+      "name": "samanthika rajapakshe",
+      "email": "samanthikar@wyb.ac.lk",
+      "registration_number": null,
+      "password_hash": "cceb3c3bca3efac3aee98ad3c480c96d:564875eff547d8dc1305e88ef73ff2c8d40f5368d4e752e2a99293c1f2ee277e0d72eacca3db3d0b2f5c7345590012d788c950bff8a912e0f16316fd30ba4f34",
+      "role": "operator",
+      "status": "active",
+      "otp_code": null,
+      "otp_expires_at": null,
+      "created_at": "2026-07-10T07:05:47.433Z"
+    },
+    {
+      "id": 5,
+      "name": "saman",
+      "email": "lanka@wyb.ac.lk",
+      "registration_number": "234002",
+      "password_hash": "35877ec7906ccca62928d38ada0b6ecc:e31cae03fdc93d1a68240aa9f084cc8dc8ce2abdebb602fd60418759d07592278be9efaae8ec5a60874b42d969f98a9e778c46bff6f207e2f210c17335fd068c",
+      "role": "student",
+      "status": "active",
+      "otp_code": null,
+      "otp_expires_at": null,
+      "created_at": "2026-08-13T11:10:54.380Z"
+    }
+  ],
+  "papers": [
+    {
+      "id": 1,
+      "title": "CS101 Introduction to Programming - Final Exam",
+      "faculty": "Faculty of Science & Technology",
+      "department": "Computer Science",
+      "academic_year": "2024/2025",
+      "semester": "Semester 1",
+      "file_path": "/storage/papers/cs101_final_2024.pdf",
+      "is_locked": false,
+      "uploaded_by": 2,
+      "uploaded_at": "2026-07-08T12:15:16.093Z"
+    },
+    {
+      "id": 2,
+      "title": "MATH203 Calculus II - Midterm",
+      "faculty": "Faculty of Science & Technology",
+      "department": "Mathematics",
+      "academic_year": "2024/2025",
+      "semester": "Semester 1",
+      "file_path": "/storage/papers/math203_midterm_2024.pdf",
+      "is_locked": true,
+      "uploaded_by": 2,
+      "uploaded_at": "2026-07-08T12:15:16.093Z"
+    },
+    {
+      "id": 3,
+      "title": "ACT 1223 Computer Software Applications - Practical",
+      "faculty": "Faculty of Business Studies & Finance",
+      "department": "Department of Accountancy",
+      "academic_year": "2023/2024",
+      "semester": "Semester 2",
+      "file_path": "/storage/papers/1786622114092_Paper.pdf",
+      "is_locked": false,
+      "uploaded_by": 2,
+      "uploaded_at": "2026-08-13T11:55:14.095Z"
+    }
+  ],
+  "activity_logs": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-08T12:16:02.344Z"
+    },
+    {
+      "id": 2,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-07-08T12:18:41.968Z"
+    },
+    {
+      "id": 3,
+      "user_id": 3,
+      "action_type": "login",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-07-08T12:23:36.010Z"
+    },
+    {
+      "id": 4,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T03:45:32.698Z"
+    },
+    {
+      "id": 5,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T04:00:40.832Z"
+    },
+    {
+      "id": 6,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T04:36:52.381Z"
+    },
+    {
+      "id": 7,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T04:36:58.891Z"
+    },
+    {
+      "id": 8,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T04:37:02.533Z"
+    },
+    {
+      "id": 9,
+      "user_id": 3,
+      "action_type": "login",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T09:56:03.826Z"
+    },
+    {
+      "id": 10,
+      "user_id": 3,
+      "action_type": "login",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T09:59:24.131Z"
+    },
+    {
+      "id": 11,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T10:00:26.776Z"
+    },
+    {
+      "id": 12,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T10:01:47.644Z"
+    },
+    {
+      "id": 13,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T10:02:34.897Z"
+    },
+    {
+      "id": 14,
+      "user_id": 2,
+      "action_type": "login",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T10:03:43.676Z"
+    },
+    {
+      "id": 15,
+      "user_id": 2,
+      "action_type": "login",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-07-09T10:10:08.464Z"
+    },
+    {
+      "id": 16,
+      "user_id": 2,
+      "action_type": "login",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T06:36:07.692Z"
+    },
+    {
+      "id": 17,
+      "user_id": 2,
+      "action_type": "login",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T06:36:32.964Z"
+    },
+    {
+      "id": 18,
+      "user_id": 3,
+      "action_type": "login",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T06:56:26.445Z"
+    },
+    {
+      "id": 19,
+      "user_id": 2,
+      "action_type": "login",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T07:00:16.544Z"
+    },
+    {
+      "id": 20,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T07:02:40.768Z"
+    },
+    {
+      "id": 21,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T07:04:49.739Z"
+    },
+    {
+      "id": 22,
+      "user_id": 1,
+      "action_type": "create_user",
+      "target_id": 4,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T07:05:47.446Z"
+    },
+    {
+      "id": 23,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T08:55:32.327Z"
+    },
+    {
+      "id": 24,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 4,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T08:56:05.529Z"
+    },
+    {
+      "id": 25,
+      "user_id": 2,
+      "action_type": "login",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T08:58:43.140Z"
+    },
+    {
+      "id": 26,
+      "user_id": 3,
+      "action_type": "login",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:00:07.417Z"
+    },
+    {
+      "id": 27,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:04:55.248Z"
+    },
+    {
+      "id": 28,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:05:35.910Z"
+    },
+    {
+      "id": 29,
+      "user_id": 3,
+      "action_type": "login",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:21:03.399Z"
+    },
+    {
+      "id": 30,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:22:15.492Z"
+    },
+    {
+      "id": 31,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:22:33.509Z"
+    },
+    {
+      "id": 32,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:24:16.966Z"
+    },
+    {
+      "id": 33,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:24:46.761Z"
+    },
+    {
+      "id": 34,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:30:19.059Z"
+    },
+    {
+      "id": 35,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:30:32.479Z"
+    },
+    {
+      "id": 36,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:38:03.630Z"
+    },
+    {
+      "id": 37,
+      "user_id": 1,
+      "action_type": "update_user",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-07-10T09:38:23.635Z"
+    },
+    {
+      "id": 38,
+      "user_id": 3,
+      "action_type": "login",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:07:52.569Z"
+    },
+    {
+      "id": 39,
+      "user_id": 2,
+      "action_type": "login",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:09:08.633Z"
+    },
+    {
+      "id": 40,
+      "user_id": 2,
+      "action_type": "create_user",
+      "target_id": 5,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:10:54.391Z"
+    },
+    {
+      "id": 41,
+      "user_id": 5,
+      "action_type": "login",
+      "target_id": 5,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:11:38.225Z"
+    },
+    {
+      "id": 42,
+      "user_id": 5,
+      "action_type": "login",
+      "target_id": 5,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:14:41.295Z"
+    },
+    {
+      "id": 43,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:20:20.539Z"
+    },
+    {
+      "id": 44,
+      "user_id": 5,
+      "action_type": "login",
+      "target_id": 5,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:21:08.276Z"
+    },
+    {
+      "id": 45,
+      "user_id": 5,
+      "action_type": "login",
+      "target_id": 5,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:22:44.553Z"
+    },
+    {
+      "id": 46,
+      "user_id": 1,
+      "action_type": "login",
+      "target_id": 1,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:23:32.609Z"
+    },
+    {
+      "id": 47,
+      "user_id": 2,
+      "action_type": "login",
+      "target_id": 2,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:31:44.651Z"
+    },
+    {
+      "id": 48,
+      "user_id": 2,
+      "action_type": "upload",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:55:14.109Z"
+    },
+    {
+      "id": 49,
+      "user_id": 5,
+      "action_type": "login",
+      "target_id": 5,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:56:39.186Z"
+    },
+    {
+      "id": 50,
+      "user_id": 5,
+      "action_type": "download",
+      "target_id": 3,
+      "ip_address": "::1",
+      "timestamp": "2026-08-13T11:56:57.588Z"
+    }
+  ]
+}
